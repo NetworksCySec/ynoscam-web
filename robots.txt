@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /sauvegardes-2023/
+Sitemap: https://www.ynoscam.evidenseek.com/sitemap.xml
