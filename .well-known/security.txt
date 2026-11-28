@@ -1,1 +1,5 @@
-
+Contact: mailto:securite@ynoscam.evidenseek.com
+Acknowledgments: https://www.ynoscam.evidenseek.com/remerciements.html
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: fr
+Canonical: https://www.ynoscam.evidenseek.com/.well-known/security.txt
