@@ -1,4 +1,6 @@
-/* Ynoscam - comportements du site */
+/* Ynoscam - comportements du site
+ * v2.3 - maintenance : dnahcram
+ */
 (function () {
   "use strict";
 
