@@ -1,5 +1,5 @@
 /* Ynoscam - comportements du site
- * v2.3 - maintenance : dnahcram
+ * v2.3 - maintenance : halcyon_jm31
  */
 (function () {
   "use strict";
