@@ -1,0 +1,10 @@
+/* TEAM */
+Direction: Camille Fournier
+Systemes d'information: Julien Marchand
+Formation: Lea Roussel
+Securite: Theo Valat
+Communication: Ines Carpentier
+
+/* SITE */
+Derniere mise a jour: 2026/11/28
+Standards: HTML5, CSS3, JavaScript
