@@ -113,3 +113,6 @@ table.t td,table.t th{vertical-align:top}
   nav.main.open{display:flex}
 }
 @media(max-width:560px){.cta .btn{width:100%;justify-content:center}.stats{grid-template-columns:1fr 1fr}.stat b{font-size:1.7rem}}
+
+.postimg{display:block;width:100%;height:auto;border-radius:12px;margin-top:1rem;border:1px solid var(--line)}
+.t a{color:var(--accent)}
