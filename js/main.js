@@ -95,3 +95,5 @@
     console.log("Vous inspectez la page ? Rien d'interessant ici. L'ancien serveur de test n'est plus en ligne.");
   }
 })();
+
+//# sourceMappingURL=main.js.map

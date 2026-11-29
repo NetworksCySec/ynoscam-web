@@ -1,3 +1,6 @@
+# robots.txt - maj nov. 2026
+# TODO jmarchand : retirer /tmp/ et /sauvegardes-2023/ apres la migration
+# Equipe et contacts du site : voir humans.txt
 User-agent: *
 Disallow: /cgi-bin/
 Disallow: /tmp/
