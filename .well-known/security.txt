@@ -1,5 +1,7 @@
+# Equipe technique du site : voir humans.txt
 Contact: mailto:securite@ynoscam.evidenseek.com
 Acknowledgments: https://www.ynoscam.evidenseek.com/remerciements.html
+Encryption: https://www.ynoscam.evidenseek.com/.well-known/pgp-key.txt
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: fr
 Canonical: https://www.ynoscam.evidenseek.com/.well-known/security.txt
